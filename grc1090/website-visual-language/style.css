@@ -91,7 +91,7 @@ video {
 
 
 div.home-container {
-	background: #fafafa;
+	background-image: url(booth2.jpg);
 	background-size: cover;
 	position: relative;
 	width: 100%;
@@ -115,6 +115,7 @@ img {
 	/*Please leave this line.*/
 	display: block;
 	margin: 1em 1.4em;
+	margin-right: 1.4em;
 	max-width: 93%;
 }
 
@@ -126,7 +127,7 @@ header {
 }
 
 h1 {
-	width: 270px;
+	width: 180px;
 }
 
 h2,
@@ -137,15 +138,16 @@ h4 {
 
 h2 {
 	font-size: 2em;
-	font-family: sans-serif;
-	margin: 1.4em 1em 1em;
+	font-family: geneva;
+	margin: 1.4em 1em 0em;
+	margin-left: 0.8em;
 }
 
 h3 {
-	font-size: 1.5em;
-	font-family: sans-serif;
-	margin: 1em 1em 1em;
-	margin-left: 1.2em;
+	font-size: 1.2em;
+	font-family: tahoma;
+	margin-left: 1.4em;
+	margin-top: 1.2em;
 }
 
 h4 {
@@ -167,10 +169,6 @@ ul li {
 	list-style-type: none;
 }
 
-figure {
-	margin-bottom: ____;
-}
-
 main.menu ul {
 	margin: 1em 1em;
 	margin-left: 1.2em;
@@ -181,6 +179,13 @@ main.menu ul li {
 	display: grid;
 	grid-template-columns: 1fr auto;
 	grid-template-rows: auto auto;
+}
+
+main.menu h2{
+font-size: 2em;
+	font-family: geneva;
+	margin: 1.4em 1em 1em;
+	margin-left: 0.8em;
 }
 
 p {
@@ -211,10 +216,11 @@ p.price {
 
 nav ul li {
 	text-transform: uppercase;
-	font-family: sans-serif;
+	font-family: geneva;
 	font-weight: bold;
 	margin-bottom: 1.2em;
-	font-size: 1.5rem;
+	font-size: 1rem;
+	max-block-size: 1.5em;
 }
 
 nav ul li a {
@@ -223,12 +229,12 @@ nav ul li a {
 	padding: 0.3em 0.3em 0.3em;
 }
 nav ul li.selected a{
-	color: #fafafa;
-	background-color: #808080;
+	color: #e6beb3;
+	background-color: #fafafa;
 }
 
 p.slogan {
-	font-size: 3.6em;
+	font-size: 3em;
 	font-family: serif;
 	font-style: italic;
 	margin: 1em 0.5em 2.7em;
@@ -245,13 +251,19 @@ footer {
 	background: tomato;
 }
 ul.hours{
-	line-height: 2.3em;
+	line-height: 2em;
 	margin-left: 1.5em;
+	margin-top: 0.5em;
+	font-family: sans-serif;
 }
 address {
 	color: #808080;
 	font-family: sans-serif;
-	margin-left: 1.5em;
+	margin-left: 0.7em;
+	margin-top: 0em;
+}
+address p{
+	line-height: 2em;
 }
 
 footer p {
@@ -272,7 +284,7 @@ footer p {
 		font-size: 2em;
 	}
 	html{
-		background-color: #cccccc;
+		background-color: #e6beb3;
 	}
 	body{
 		margin: 0 auto;
@@ -280,5 +292,14 @@ footer p {
 		max-width: 80em;
 		box-sizing: border-box;
 
+	}
+	h1{
+		width: 270px
+	}
+	nav ul li{
+		font-size: 1.5rem;
+	}
+	p.slogan{
+		font-size: 3.6em;
 	}
 }
