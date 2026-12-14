@@ -114,8 +114,8 @@ img {
 	width: 100%;
 	/*Please leave this line.*/
 	display: block;
-	margin: 1em 1.4em;
-	margin-right: 1.4em;
+	margin: auto;
+	margin-top: 1em;
 	max-width: 93%;
 }
 
@@ -171,7 +171,7 @@ ul li {
 
 main.menu ul {
 	margin: 1em 1em;
-	margin-left: 1.2em;
+	margin-left: 1.7em;
 }
 
 main.menu ul li {
@@ -228,6 +228,7 @@ nav ul li a {
 	color: white;
 	background-color: #cccccc;
 	padding: 0.3em 0.3em 0.3em;
+	box-shadow: 5px 5px 2.5px 0 rgba(0, 0, 0, 0.1);
 }
 
 nav ul li.selected a {
@@ -246,6 +247,7 @@ p.slogan {
 	font-style: italic;
 	margin: 1em 0.5em 2.7em;
 	color: #e6beb3;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 footer {
@@ -276,9 +278,17 @@ address p {
 	line-height: 2em;
 }
 
+address.home-address {
+	color: #ffa111;
+	font-family: sans-serif;
+	line-height: 2em;
+	margin-left: 5.7em;
+}
+
 footer p {
 	margin: 0;
 	font-family: sans-serif;
+	white-space: nowrap;
 }
 
 @media screen and (min-width: 60em) {
@@ -348,11 +358,6 @@ footer p {
     position: relative;
     top: 0;
   }
-  .card:hover {
-    transition: all 0.1s ease-in;
-    top: -2px;
-    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
-  }
  
   .cardphoto {
     max-height: 250px;
@@ -360,14 +365,16 @@ footer p {
   }
  
   .cardarticle {
-    padding: 2.5rem;
+    padding-top: 0.5rem;
+	margin-left: 1rem;
+	padding-bottom: 2rem;
     flex-grow: 1;
   }
  
   /* typography */
   .cardh3 {
     font-size: 2rem;
-    margin: 0;
+    margin-left: 1rem;
     color: #ffa111;
   }
  
