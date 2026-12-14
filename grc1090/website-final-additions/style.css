@@ -171,7 +171,7 @@ ul li {
 
 main.menu ul {
 	margin: 1em 1em;
-	margin-left: 1.7em;
+	margin-left: 0em;
 }
 
 main.menu ul li {
@@ -185,7 +185,14 @@ main.menu h2 {
 	font-size: 2em;
 	font-family: geneva;
 	margin: 1.4em 1em 1em;
-	margin-left: 0.8em;
+	margin-left: 0.4em;
+}
+
+main.menu h3 {
+	font-size: 1.2em;
+	font-family: tahoma;
+	margin-left: 0.7em;
+	margin-top: 1.2em;
 }
 
 p {
@@ -282,7 +289,7 @@ address.home-address {
 	color: #ffa111;
 	font-family: sans-serif;
 	line-height: 2em;
-	margin-left: 5.7em;
+	margin-left: 1em;
 }
 
 footer p {
@@ -329,74 +336,88 @@ footer p {
 	p.slogan {
 		font-size: 3.6em;
 	}
+
+	main.menu ul {
+		margin-left: 1.8em;
+	}
+
+	main.menu h3 {
+		margin-left: 2.3em;
+	}
+	address.home-address {
+	margin-left: 5.7em;
+}
+main.menu h2 {
+	margin-left: 1.3em;
+}
 }
 
 .cardphoto img {
-    display: block;
-    max-width: 100%;
-	margin:0;
-  }
- 
-  /* make the Section class cards here.  */
- 
-  .cards {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-bottom: 50px;
-  }
- 
-  /* make the card flex. The default is row so change flex direction to vertical. */
-  .card {
-    background-color: #fafafa;
-    display: flex;
-    flex-direction: column;
-    margin: 10px;
-    min-width: 250px;
-    max-width: 350px;
-    box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
-    position: relative;
-    top: 0;
-  }
- 
-  .cardphoto {
-    max-height: 250px;
-    overflow: hidden;
-  }
- 
-  .cardarticle {
-    padding-top: 0.5rem;
+	display: block;
+	max-width: 100%;
+	margin: 0;
+}
+
+/* make the Section class cards here.  */
+
+.cards {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin-bottom: 50px;
+}
+
+/* make the card flex. The default is row so change flex direction to vertical. */
+.card {
+	background-color: #fafafa;
+	display: flex;
+	flex-direction: column;
+	margin: 10px;
+	min-width: 250px;
+	max-width: 350px;
+	box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
+	position: relative;
+	top: 0;
+}
+
+.cardphoto {
+	max-height: 250px;
+	overflow: hidden;
+}
+
+.cardarticle {
+	padding-top: 0.5rem;
 	margin-left: 1rem;
 	padding-bottom: 2rem;
-    flex-grow: 1;
-  }
- 
-  /* typography */
-  .cardh3 {
-    font-size: 2rem;
-    margin-left: 1rem;
-    color: #ffa111;
-  }
- 
-  .card p {
-    font-size: 1rem;
-    line-height: 1.5;
-  }
- 
-  .card footer {
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: #fafafa;
-    text-transform: uppercase;
-    margin: 0;
-    text-align: center;
-	background-color: #fafafa;
-  }
+	flex-grow: 1;
+}
 
-  .cardh3 h3{
-      color:#444;
-  }
- 
-  .card p {
-      color: grey;
-  }
+/* typography */
+.cardh3 {
+	font-size: 2rem;
+	margin-left: 1rem;
+	color: #ffa111;
+}
+
+.card p {
+	font-size: 1rem;
+	line-height: 1.5;
+}
+
+.card footer {
+	font-size: 1.2rem;
+	font-weight: bold;
+	color: #fafafa;
+	text-transform: uppercase;
+	margin: 0;
+	text-align: center;
+	background-color: #fafafa;
+}
+
+.cardh3 h3 {
+	color: #444;
+}
+
+.card p {
+	color: grey;
+}
